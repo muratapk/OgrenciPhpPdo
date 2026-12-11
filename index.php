@@ -1,5 +1,16 @@
 <?php include_once("header.php");?>
+<?php
+session_start();
+if(!isset($_SESSION['user']))
+    {
+       echo "<script>
+        alert('Yetkisiz Giriş Denemesi');
+        window.location.href='login.php';
+       
+       </script>";
+    }
 
+?>
     <!-- Page Wrapper -->
     <div id="wrapper">
 

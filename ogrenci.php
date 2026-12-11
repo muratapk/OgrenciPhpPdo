@@ -1,4 +1,4 @@
-<form method="post" action="kayit.php">
+<form method="post" action="kayit.php" enctype="multipart/form-data">
 <input type="text" name="Adi" placeholder="Adınızı Girin :"/>
 <br>
 <input type="text" name="Soyadi" placeholder="Soyadını Girin :" />
@@ -9,6 +9,6 @@
 <br>
 <input type="date" name="dogumtarihi" placeholder="Doğum Tarihini Girin:" id="">
 <br>
-<input type="text" name="resim" placeholder="Resim Yükleyin" id="">
+<input type="file" name="resim" placeholder="Resim Yükleyin" id="">
 <input type="submit" value="Kayıt">
 </form>
